@@ -1,0 +1,8 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+.gradle/
+.kotlin/
+build/
+local.properties
+*.iml
+# Native libraries are build output of the buildUsbdacNative task.
+usbdac/src/main/jniLibs/
